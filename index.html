@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/script.js" defer></script>
+    <!-- <script src="/index.js" defer></script> -->
+  </head>
+  <body>
+    <div
+      class="container mx-auto flex py-[30px] min-h-screen px-5 gap-4 pl-5 pr-5 items-center justify-center"
+    >
+      <div
+        class="flex flex-col items-start justify-start bg-white shadow-md rounded-xl w-full max-w-[500px] px-3 maincard"
+      >
+        <h1 class="text-2xl font-bold pt-2 pb-2" id="question"></h1>
+        <hr class="color-gray-500 w-full" />
+        <ul class="flex flex-col w-full gap-4 py-5">
+          <li
+            class="flex items-center border border-gray-500 rounded-xl py-2 px-3 gap-2 w-full option"
+          >
+            <input type="radio" name="answer" id="answer1" class="answer" />
+            <label for="answer1" id="option1" class="optionEle"></label>
+          </li>
+          <li
+            class="flex items-center border border-gray-500 rounded-xl py-2 px-3 gap-2 w-full option"
+          >
+            <input type="radio" name="answer" id="answer2" class="answer" />
+            <label for="answer2" id="option2" class="optionEle"></label>
+          </li>
+          <li
+            class="flex items-center border border-gray-500 rounded-xl py-2 px-3 gap-2 w-full option"
+          >
+            <input type="radio" name="answer" id="answer3" class="answer" />
+            <label for="answer3" id="option3" class="optionEle"></label>
+          </li>
+          <li
+            class="flex items-center border border-gray-500 rounded-xl py-2 px-3 gap-2 w-full option"
+          >
+            <input type="radio" name="answer" id="answer4" class="answer" />
+            <label for="answer4" id="option4" class="optionEle"></label>
+          </li>
+        </ul>
+        <hr class="color-gray-500 w-full" />
+        <div class="py-4 text-end w-full">
+          <button
+            id="next"
+            type="submit"
+            class="bg-green-500 px-3 py-1 rounded-[8px] text-white text-[14px] font-semibold"
+          >
+            Next
+          </button>
+        </div>
+      </div>
+      <div
+        class="flex flex-col w-full justify-center items-center p-4 gap-5 hidden"
+        id="result"
+      >
+        <span class="text-2xl text-green-500">Congratulations 🥳</span>
+        <span class="text-xl score"></span>
+        <button
+          id="answerButton"
+          class="bg-blue-500 px-3 py-1 rounded-[8px] text-white text-[14px] font-semibold"
+        >
+          See your answers
+        </button>
+      </div>
+      <div
+        class="flex w-full p-4 gap-5 hidden overflow-x-scroll no-scrollbar"
+        id="showAnswerEle"
+      ></div>
+    </div>
+  </body>
+</html>
